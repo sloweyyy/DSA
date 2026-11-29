@@ -1,13 +1,5 @@
 [
   {
-    "problem_number": "00449",
-    "title": "Serialize and Deserialize BST",
-    "language": "Rust",
-    "leetcode_url": "https://leetcode.com/problems/serialize-and-deserialize-bst",
-    "filepath": "LeetCode Daily/00449. Serialize and Deserialize BST.rs",
-    "commit_hash": "1d6838b"
-  },
-  {
     "problem_number": "00450",
     "title": "Delete Node in a BST",
     "language": "C++",
@@ -78,5 +70,13 @@
     "leetcode_url": "https://leetcode.com/problems/maximum-number-of-items-from-sale-i",
     "filepath": "LeetCode Daily/03946. Maximum Number of Items From Sale I.c",
     "commit_hash": "3e2e297"
+  },
+  {
+    "problem_number": "02076",
+    "title": "Process Restricted Friend Requests",
+    "language": "Rust",
+    "leetcode_url": "https://leetcode.com/problems/process-restricted-friend-requests",
+    "filepath": "LeetCode Daily/02076. Process Restricted Friend Requests.rs",
+    "commit_hash": "4432eaf"
   }
 ]
