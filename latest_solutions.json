@@ -1,13 +1,5 @@
 [
   {
-    "problem_number": "00450",
-    "title": "Delete Node in a BST",
-    "language": "C++",
-    "leetcode_url": "https://leetcode.com/problems/delete-node-in-a-bst",
-    "filepath": "LeetCode Daily/00450. Delete Node in a BST.cpp",
-    "commit_hash": "1d6838b"
-  },
-  {
     "problem_number": "00452",
     "title": "Minimum Number of Arrows to Burst Balloons",
     "language": "Swift",
@@ -78,5 +70,13 @@
     "leetcode_url": "https://leetcode.com/problems/process-restricted-friend-requests",
     "filepath": "LeetCode Daily/02076. Process Restricted Friend Requests.rs",
     "commit_hash": "4432eaf"
+  },
+  {
+    "problem_number": "01357",
+    "title": "Apply Discount Every n Orders",
+    "language": "Scala",
+    "leetcode_url": "https://leetcode.com/problems/apply-discount-every-n-orders",
+    "filepath": "LeetCode Daily/01357. Apply Discount Every n Orders.scala",
+    "commit_hash": "0d12041"
   }
 ]
