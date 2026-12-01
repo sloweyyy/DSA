@@ -1,13 +1,5 @@
 [
   {
-    "problem_number": "00452",
-    "title": "Minimum Number of Arrows to Burst Balloons",
-    "language": "Swift",
-    "leetcode_url": "https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons",
-    "filepath": "LeetCode Daily/00452. Minimum Number of Arrows to Burst Balloons.swift",
-    "commit_hash": "1d6838b"
-  },
-  {
     "problem_number": "03331",
     "title": "Find Subtree Sizes After Changes",
     "language": "Python",
@@ -78,5 +70,13 @@
     "leetcode_url": "https://leetcode.com/problems/apply-discount-every-n-orders",
     "filepath": "LeetCode Daily/01357. Apply Discount Every n Orders.scala",
     "commit_hash": "0d12041"
+  },
+  {
+    "problem_number": "01201",
+    "title": "Ugly Number III",
+    "language": "C++",
+    "leetcode_url": "https://leetcode.com/problems/ugly-number-iii",
+    "filepath": "LeetCode Daily/01201. Ugly Number III.cpp",
+    "commit_hash": "796cb16"
   }
 ]
