@@ -1,13 +1,5 @@
 [
   {
-    "problem_number": "03331",
-    "title": "Find Subtree Sizes After Changes",
-    "language": "Python",
-    "leetcode_url": "https://leetcode.com/problems/find-subtree-sizes-after-changes",
-    "filepath": "LeetCode Daily/03331. Find Subtree Sizes After Changes.py",
-    "commit_hash": "ca41bb6"
-  },
-  {
     "problem_number": "02124",
     "title": "Check if All A's Appears Before All B's",
     "language": "TypeScript",
@@ -78,5 +70,13 @@
     "leetcode_url": "https://leetcode.com/problems/ugly-number-iii",
     "filepath": "LeetCode Daily/01201. Ugly Number III.cpp",
     "commit_hash": "796cb16"
+  },
+  {
+    "problem_number": "03884",
+    "title": "First Matching Character From Both Ends",
+    "language": "C++",
+    "leetcode_url": "https://leetcode.com/problems/first-matching-character-from-both-ends",
+    "filepath": "LeetCode Daily/03884. First Matching Character From Both Ends.cpp",
+    "commit_hash": "5c7c23d"
   }
 ]
