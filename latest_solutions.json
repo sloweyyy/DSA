@@ -1,13 +1,5 @@
 [
   {
-    "problem_number": "02124",
-    "title": "Check if All A's Appears Before All B's",
-    "language": "TypeScript",
-    "leetcode_url": "https://leetcode.com/problems/check-if-all-as-appears-before-all-bs",
-    "filepath": "LeetCode Daily/02124. Check if All A's Appears Before All B's.ts",
-    "commit_hash": "ff79c6d"
-  },
-  {
     "problem_number": "01352",
     "title": "Product of the Last K Numbers",
     "language": "Erlang",
@@ -78,5 +70,13 @@
     "leetcode_url": "https://leetcode.com/problems/first-matching-character-from-both-ends",
     "filepath": "LeetCode Daily/03884. First Matching Character From Both Ends.cpp",
     "commit_hash": "5c7c23d"
+  },
+  {
+    "problem_number": "03561",
+    "title": "Resulting String After Adjacent Removals",
+    "language": "Scala",
+    "leetcode_url": "https://leetcode.com/problems/resulting-string-after-adjacent-removals",
+    "filepath": "LeetCode Daily/03561. Resulting String After Adjacent Removals.scala",
+    "commit_hash": "916da3c"
   }
 ]
