@@ -1,13 +1,5 @@
 [
   {
-    "problem_number": "01352",
-    "title": "Product of the Last K Numbers",
-    "language": "Erlang",
-    "leetcode_url": "https://leetcode.com/problems/product-of-the-last-k-numbers",
-    "filepath": "LeetCode Daily/01352. Product of the Last K Numbers.erl",
-    "commit_hash": "ffc649b"
-  },
-  {
     "problem_number": "03411",
     "title": "Maximum Subarray With Equal Products",
     "language": "Go",
@@ -78,5 +70,13 @@
     "leetcode_url": "https://leetcode.com/problems/resulting-string-after-adjacent-removals",
     "filepath": "LeetCode Daily/03561. Resulting String After Adjacent Removals.scala",
     "commit_hash": "916da3c"
+  },
+  {
+    "problem_number": "02097",
+    "title": "Valid Arrangement of Pairs",
+    "language": "Erlang",
+    "leetcode_url": "https://leetcode.com/problems/valid-arrangement-of-pairs",
+    "filepath": "LeetCode Daily/02097. Valid Arrangement of Pairs.erl",
+    "commit_hash": "6fba9ce"
   }
 ]
