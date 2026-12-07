@@ -12,29 +12,29 @@ Here are my most recent LeetCode solutions:
 
 | Problem | Solution | Language | Commit |
 |---------|----------|----------|--------|
-| [Valid Arrangement of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs) | [View Solution](https://github.com/sloweyyy/DSA/blob/main/LeetCode%20Daily/02097.%20Valid%20Arrangement%20of%20Pairs.erl) | Erlang | [6fba9ce](https://github.com/sloweyyy/DSA/commit/6fba9ce2a06b18c0423787caa48e3729a4004235) |
-| [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals) | [View Solution](https://github.com/sloweyyy/DSA/blob/main/LeetCode%20Daily/03561.%20Resulting%20String%20After%20Adjacent%20Removals.scala) | Scala | [916da3c](https://github.com/sloweyyy/DSA/commit/6fba9ce2a06b18c0423787caa48e3729a4004235) |
-| [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends) | [View Solution](https://github.com/sloweyyy/DSA/blob/main/LeetCode%20Daily/03884.%20First%20Matching%20Character%20From%20Both%20Ends.cpp) | C++ | [5c7c23d](https://github.com/sloweyyy/DSA/commit/6fba9ce2a06b18c0423787caa48e3729a4004235) |
-| [Ugly Number III](https://leetcode.com/problems/ugly-number-iii) | [View Solution](https://github.com/sloweyyy/DSA/blob/main/LeetCode%20Daily/01201.%20Ugly%20Number%20III.cpp) | C++ | [796cb16](https://github.com/sloweyyy/DSA/commit/6fba9ce2a06b18c0423787caa48e3729a4004235) |
-| [Apply Discount Every n Orders](https://leetcode.com/problems/apply-discount-every-n-orders) | [View Solution](https://github.com/sloweyyy/DSA/blob/main/LeetCode%20Daily/01357.%20Apply%20Discount%20Every%20n%20Orders.scala) | Scala | [0d12041](https://github.com/sloweyyy/DSA/commit/6fba9ce2a06b18c0423787caa48e3729a4004235) |
-| [Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests) | [View Solution](https://github.com/sloweyyy/DSA/blob/main/LeetCode%20Daily/02076.%20Process%20Restricted%20Friend%20Requests.rs) | Rust | [4432eaf](https://github.com/sloweyyy/DSA/commit/6fba9ce2a06b18c0423787caa48e3729a4004235) |
-| [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i) | [View Solution](https://github.com/sloweyyy/DSA/blob/main/LeetCode%20Daily/03946.%20Maximum%20Number%20of%20Items%20From%20Sale%20I.c) | C | [3e2e297](https://github.com/sloweyyy/DSA/commit/6fba9ce2a06b18c0423787caa48e3729a4004235) |
-| [Stone Removal Game](https://leetcode.com/problems/stone-removal-game) | [View Solution](https://github.com/sloweyyy/DSA/blob/main/LeetCode%20Daily/03360.%20Stone%20Removal%20Game.c) | C | [50c119f](https://github.com/sloweyyy/DSA/commit/6fba9ce2a06b18c0423787caa48e3729a4004235) |
-| [Smallest Unique Subarray](https://leetcode.com/problems/smallest-unique-subarray) | [View Solution](https://github.com/sloweyyy/DSA/blob/main/LeetCode%20Daily/03934.%20Smallest%20Unique%20Subarray.py) | Python | [821cc55](https://github.com/sloweyyy/DSA/commit/6fba9ce2a06b18c0423787caa48e3729a4004235) |
-| [Maximum Subarray With Equal Products](https://leetcode.com/problems/maximum-subarray-with-equal-products) | [View Solution](https://github.com/sloweyyy/DSA/blob/main/LeetCode%20Daily/03411.%20Maximum%20Subarray%20With%20Equal%20Products.go) | Go | [77fb660](https://github.com/sloweyyy/DSA/commit/6fba9ce2a06b18c0423787caa48e3729a4004235) |
+| [Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters) | [View Solution](https://github.com/sloweyyy/DSA/blob/main/LeetCode%20Daily/02086.%20Minimum%20Number%20of%20Food%20Buckets%20to%20Feed%20the%20Hamsters.rkt) | Racket | [f1360e3](https://github.com/sloweyyy/DSA/commit/f1360e348f3eeab14409b7cc7a303cf484913c9e) |
+| [Valid Arrangement of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs) | [View Solution](https://github.com/sloweyyy/DSA/blob/main/LeetCode%20Daily/02097.%20Valid%20Arrangement%20of%20Pairs.erl) | Erlang | [6fba9ce](https://github.com/sloweyyy/DSA/commit/f1360e348f3eeab14409b7cc7a303cf484913c9e) |
+| [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals) | [View Solution](https://github.com/sloweyyy/DSA/blob/main/LeetCode%20Daily/03561.%20Resulting%20String%20After%20Adjacent%20Removals.scala) | Scala | [916da3c](https://github.com/sloweyyy/DSA/commit/f1360e348f3eeab14409b7cc7a303cf484913c9e) |
+| [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends) | [View Solution](https://github.com/sloweyyy/DSA/blob/main/LeetCode%20Daily/03884.%20First%20Matching%20Character%20From%20Both%20Ends.cpp) | C++ | [5c7c23d](https://github.com/sloweyyy/DSA/commit/f1360e348f3eeab14409b7cc7a303cf484913c9e) |
+| [Ugly Number III](https://leetcode.com/problems/ugly-number-iii) | [View Solution](https://github.com/sloweyyy/DSA/blob/main/LeetCode%20Daily/01201.%20Ugly%20Number%20III.cpp) | C++ | [796cb16](https://github.com/sloweyyy/DSA/commit/f1360e348f3eeab14409b7cc7a303cf484913c9e) |
+| [Apply Discount Every n Orders](https://leetcode.com/problems/apply-discount-every-n-orders) | [View Solution](https://github.com/sloweyyy/DSA/blob/main/LeetCode%20Daily/01357.%20Apply%20Discount%20Every%20n%20Orders.scala) | Scala | [0d12041](https://github.com/sloweyyy/DSA/commit/f1360e348f3eeab14409b7cc7a303cf484913c9e) |
+| [Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests) | [View Solution](https://github.com/sloweyyy/DSA/blob/main/LeetCode%20Daily/02076.%20Process%20Restricted%20Friend%20Requests.rs) | Rust | [4432eaf](https://github.com/sloweyyy/DSA/commit/f1360e348f3eeab14409b7cc7a303cf484913c9e) |
+| [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i) | [View Solution](https://github.com/sloweyyy/DSA/blob/main/LeetCode%20Daily/03946.%20Maximum%20Number%20of%20Items%20From%20Sale%20I.c) | C | [3e2e297](https://github.com/sloweyyy/DSA/commit/f1360e348f3eeab14409b7cc7a303cf484913c9e) |
+| [Stone Removal Game](https://leetcode.com/problems/stone-removal-game) | [View Solution](https://github.com/sloweyyy/DSA/blob/main/LeetCode%20Daily/03360.%20Stone%20Removal%20Game.c) | C | [50c119f](https://github.com/sloweyyy/DSA/commit/f1360e348f3eeab14409b7cc7a303cf484913c9e) |
+| [Smallest Unique Subarray](https://leetcode.com/problems/smallest-unique-subarray) | [View Solution](https://github.com/sloweyyy/DSA/blob/main/LeetCode%20Daily/03934.%20Smallest%20Unique%20Subarray.py) | Python | [821cc55](https://github.com/sloweyyy/DSA/commit/f1360e348f3eeab14409b7cc7a303cf484913c9e) |
 
 
 ## 📊 Languages Used
 
 Here's a breakdown of the languages I've been using, along with their contribution percentage:
 
-- Java: 18.32%
-- JavaScript: 17.02%
-- TypeScript: 14.30%
-- C++: 11.35%
-- C#: 10.87%
-- Python: 6.03%
-- Go: 5.91%
+- Java: 18.30%
+- JavaScript: 17.00%
+- TypeScript: 14.29%
+- C++: 11.33%
+- C#: 10.86%
+- Python: 6.02%
+- Go: 5.90%
 - PHP: 2.36%
 - Dart: 1.65%
 - Erlang: 1.65%
@@ -45,7 +45,7 @@ Here's a breakdown of the languages I've been using, along with their contributi
 - Rust: 1.30%
 - Swift: 1.06%
 - Ruby: 1.06%
-- Racket: 0.47%
+- Racket: 0.59%
 - Bash: 0.47%
 
 
@@ -87,4 +87,4 @@ Feel free to reach out via email at truonglevinhphuc2006@gmail.com for any quest
 
 ---
 
-*Last updated: 2026-12-06 05:04:57 UTC*
+*Last updated: 2026-12-07 05:03:55 UTC*

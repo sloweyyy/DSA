@@ -1,13 +1,5 @@
 [
   {
-    "problem_number": "03411",
-    "title": "Maximum Subarray With Equal Products",
-    "language": "Go",
-    "leetcode_url": "https://leetcode.com/problems/maximum-subarray-with-equal-products",
-    "filepath": "LeetCode Daily/03411. Maximum Subarray With Equal Products.go",
-    "commit_hash": "77fb660"
-  },
-  {
     "problem_number": "03934",
     "title": "Smallest Unique Subarray",
     "language": "Python",
@@ -78,5 +70,13 @@
     "leetcode_url": "https://leetcode.com/problems/valid-arrangement-of-pairs",
     "filepath": "LeetCode Daily/02097. Valid Arrangement of Pairs.erl",
     "commit_hash": "6fba9ce"
+  },
+  {
+    "problem_number": "02086",
+    "title": "Minimum Number of Food Buckets to Feed the Hamsters",
+    "language": "Racket",
+    "leetcode_url": "https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters",
+    "filepath": "LeetCode Daily/02086. Minimum Number of Food Buckets to Feed the Hamsters.rkt",
+    "commit_hash": "f1360e3"
   }
 ]
