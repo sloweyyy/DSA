@@ -1,13 +1,5 @@
 [
   {
-    "problem_number": "03946",
-    "title": "Maximum Number of Items From Sale I",
-    "language": "C",
-    "leetcode_url": "https://leetcode.com/problems/maximum-number-of-items-from-sale-i",
-    "filepath": "LeetCode Daily/03946. Maximum Number of Items From Sale I.c",
-    "commit_hash": "3e2e297"
-  },
-  {
     "problem_number": "02076",
     "title": "Process Restricted Friend Requests",
     "language": "Rust",
@@ -78,5 +70,13 @@
     "leetcode_url": "https://leetcode.com/problems/match-substring-after-replacement",
     "filepath": "LeetCode Daily/02301. Match Substring After Replacement.swift",
     "commit_hash": "b01aecf"
+  },
+  {
+    "problem_number": "02295",
+    "title": "Replace Elements in an Array",
+    "language": "C",
+    "leetcode_url": "https://leetcode.com/problems/replace-elements-in-an-array",
+    "filepath": "LeetCode Daily/02295. Replace Elements in an Array.c",
+    "commit_hash": "cb54578"
   }
 ]
