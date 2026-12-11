@@ -1,13 +1,5 @@
 [
   {
-    "problem_number": "02076",
-    "title": "Process Restricted Friend Requests",
-    "language": "Rust",
-    "leetcode_url": "https://leetcode.com/problems/process-restricted-friend-requests",
-    "filepath": "LeetCode Daily/02076. Process Restricted Friend Requests.rs",
-    "commit_hash": "4432eaf"
-  },
-  {
     "problem_number": "01357",
     "title": "Apply Discount Every n Orders",
     "language": "Scala",
@@ -78,5 +70,13 @@
     "leetcode_url": "https://leetcode.com/problems/replace-elements-in-an-array",
     "filepath": "LeetCode Daily/02295. Replace Elements in an Array.c",
     "commit_hash": "cb54578"
+  },
+  {
+    "problem_number": "03983",
+    "title": "Subsequence After One Replacement",
+    "language": "Python",
+    "leetcode_url": "https://leetcode.com/problems/subsequence-after-one-replacement",
+    "filepath": "LeetCode Daily/03983. Subsequence After One Replacement.py",
+    "commit_hash": "0fa8f7a"
   }
 ]
