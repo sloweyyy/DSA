@@ -1,13 +1,5 @@
 [
   {
-    "problem_number": "01357",
-    "title": "Apply Discount Every n Orders",
-    "language": "Scala",
-    "leetcode_url": "https://leetcode.com/problems/apply-discount-every-n-orders",
-    "filepath": "LeetCode Daily/01357. Apply Discount Every n Orders.scala",
-    "commit_hash": "0d12041"
-  },
-  {
     "problem_number": "01201",
     "title": "Ugly Number III",
     "language": "C++",
@@ -78,5 +70,13 @@
     "leetcode_url": "https://leetcode.com/problems/subsequence-after-one-replacement",
     "filepath": "LeetCode Daily/03983. Subsequence After One Replacement.py",
     "commit_hash": "0fa8f7a"
+  },
+  {
+    "problem_number": "03732",
+    "title": "Maximum Product of Three Elements After One Replacement",
+    "language": "Python",
+    "leetcode_url": "https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement",
+    "filepath": "LeetCode Daily/03732. Maximum Product of Three Elements After One Replacement.py",
+    "commit_hash": "aa0c846"
   }
 ]
