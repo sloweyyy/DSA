@@ -1,13 +1,5 @@
 [
   {
-    "problem_number": "01201",
-    "title": "Ugly Number III",
-    "language": "C++",
-    "leetcode_url": "https://leetcode.com/problems/ugly-number-iii",
-    "filepath": "LeetCode Daily/01201. Ugly Number III.cpp",
-    "commit_hash": "796cb16"
-  },
-  {
     "problem_number": "03884",
     "title": "First Matching Character From Both Ends",
     "language": "C++",
@@ -78,5 +70,13 @@
     "leetcode_url": "https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement",
     "filepath": "LeetCode Daily/03732. Maximum Product of Three Elements After One Replacement.py",
     "commit_hash": "aa0c846"
+  },
+  {
+    "problem_number": "01844",
+    "title": "Replace All Digits with Characters",
+    "language": "Scala",
+    "leetcode_url": "https://leetcode.com/problems/replace-all-digits-with-characters",
+    "filepath": "LeetCode Daily/01844. Replace All Digits with Characters.scala",
+    "commit_hash": "a35e328"
   }
 ]
