@@ -1,13 +1,5 @@
 [
   {
-    "problem_number": "03561",
-    "title": "Resulting String After Adjacent Removals",
-    "language": "Scala",
-    "leetcode_url": "https://leetcode.com/problems/resulting-string-after-adjacent-removals",
-    "filepath": "LeetCode Daily/03561. Resulting String After Adjacent Removals.scala",
-    "commit_hash": "916da3c"
-  },
-  {
     "problem_number": "02097",
     "title": "Valid Arrangement of Pairs",
     "language": "Erlang",
@@ -78,5 +70,13 @@
     "leetcode_url": "https://leetcode.com/problems/count-fertile-pyramids-in-a-land",
     "filepath": "LeetCode Daily/02088. Count Fertile Pyramids in a Land.go",
     "commit_hash": "1b67488"
+  },
+  {
+    "problem_number": "01992",
+    "title": "Find All Groups of Farmland",
+    "language": "PHP",
+    "leetcode_url": "https://leetcode.com/problems/find-all-groups-of-farmland",
+    "filepath": "LeetCode Daily/01992. Find All Groups of Farmland.php",
+    "commit_hash": "34dffda"
   }
 ]
