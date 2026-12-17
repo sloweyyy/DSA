@@ -1,13 +1,5 @@
 [
   {
-    "problem_number": "02086",
-    "title": "Minimum Number of Food Buckets to Feed the Hamsters",
-    "language": "Racket",
-    "leetcode_url": "https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters",
-    "filepath": "LeetCode Daily/02086. Minimum Number of Food Buckets to Feed the Hamsters.rkt",
-    "commit_hash": "f1360e3"
-  },
-  {
     "problem_number": "02256",
     "title": "Minimum Average Difference",
     "language": "Kotlin",
@@ -78,5 +70,13 @@
     "leetcode_url": "https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element",
     "filepath": "LeetCode Daily/03738. Longest Non-Decreasing Subarray After Replacing at Most One Element.c",
     "commit_hash": "885a5bb"
+  },
+  {
+    "problem_number": "03872",
+    "title": "Longest Arithmetic Sequence After Changing At Most One Element",
+    "language": "PHP",
+    "leetcode_url": "https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element",
+    "filepath": "LeetCode Daily/03872. Longest Arithmetic Sequence After Changing At Most One Element.php",
+    "commit_hash": "137b8f9"
   }
 ]
