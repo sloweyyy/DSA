@@ -1,13 +1,5 @@
 [
   {
-    "problem_number": "03983",
-    "title": "Subsequence After One Replacement",
-    "language": "Python",
-    "leetcode_url": "https://leetcode.com/problems/subsequence-after-one-replacement",
-    "filepath": "LeetCode Daily/03983. Subsequence After One Replacement.py",
-    "commit_hash": "0fa8f7a"
-  },
-  {
     "problem_number": "03732",
     "title": "Maximum Product of Three Elements After One Replacement",
     "language": "Python",
@@ -78,5 +70,13 @@
     "leetcode_url": "https://leetcode.com/problems/sum-of-subarray-ranges",
     "filepath": "LeetCode Daily/02104. Sum of Subarray Ranges.rs",
     "commit_hash": "f31627b"
+  },
+  {
+    "problem_number": "02060",
+    "title": "Check if an Original String Exists Given Two Encoded Strings",
+    "language": "Elixir",
+    "leetcode_url": "https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings",
+    "filepath": "LeetCode Daily/02060. Check if an Original String Exists Given Two Encoded Strings.ex",
+    "commit_hash": "baf84bb"
   }
 ]
