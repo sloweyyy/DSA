@@ -1,13 +1,5 @@
 [
   {
-    "problem_number": "03732",
-    "title": "Maximum Product of Three Elements After One Replacement",
-    "language": "Python",
-    "leetcode_url": "https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement",
-    "filepath": "LeetCode Daily/03732. Maximum Product of Three Elements After One Replacement.py",
-    "commit_hash": "aa0c846"
-  },
-  {
     "problem_number": "01844",
     "title": "Replace All Digits with Characters",
     "language": "Scala",
@@ -78,5 +70,13 @@
     "leetcode_url": "https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings",
     "filepath": "LeetCode Daily/02060. Check if an Original String Exists Given Two Encoded Strings.ex",
     "commit_hash": "baf84bb"
+  },
+  {
+    "problem_number": "03545",
+    "title": "Minimum Deletions for At Most K Distinct Characters",
+    "language": "Scala",
+    "leetcode_url": "https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters",
+    "filepath": "LeetCode Daily/03545. Minimum Deletions for At Most K Distinct Characters.scala",
+    "commit_hash": "814fb04"
   }
 ]
