@@ -1,13 +1,5 @@
 [
   {
-    "problem_number": "01844",
-    "title": "Replace All Digits with Characters",
-    "language": "Scala",
-    "leetcode_url": "https://leetcode.com/problems/replace-all-digits-with-characters",
-    "filepath": "LeetCode Daily/01844. Replace All Digits with Characters.scala",
-    "commit_hash": "a35e328"
-  },
-  {
     "problem_number": "02088",
     "title": "Count Fertile Pyramids in a Land",
     "language": "Go",
@@ -78,5 +70,13 @@
     "leetcode_url": "https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters",
     "filepath": "LeetCode Daily/03545. Minimum Deletions for At Most K Distinct Characters.scala",
     "commit_hash": "814fb04"
+  },
+  {
+    "problem_number": "02262",
+    "title": "Total Appeal of A String",
+    "language": "Erlang",
+    "leetcode_url": "https://leetcode.com/problems/total-appeal-of-a-string",
+    "filepath": "LeetCode Daily/02262. Total Appeal of A String.erl",
+    "commit_hash": "aadecf3"
   }
 ]
