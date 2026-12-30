@@ -1,13 +1,5 @@
 [
   {
-    "problem_number": "02088",
-    "title": "Count Fertile Pyramids in a Land",
-    "language": "Go",
-    "leetcode_url": "https://leetcode.com/problems/count-fertile-pyramids-in-a-land",
-    "filepath": "LeetCode Daily/02088. Count Fertile Pyramids in a Land.go",
-    "commit_hash": "1b67488"
-  },
-  {
     "problem_number": "01992",
     "title": "Find All Groups of Farmland",
     "language": "PHP",
@@ -78,5 +70,13 @@
     "leetcode_url": "https://leetcode.com/problems/total-appeal-of-a-string",
     "filepath": "LeetCode Daily/02262. Total Appeal of A String.erl",
     "commit_hash": "aadecf3"
+  },
+  {
+    "problem_number": "02053",
+    "title": "Kth Distinct String in an Array",
+    "language": "PHP",
+    "leetcode_url": "https://leetcode.com/problems/kth-distinct-string-in-an-array",
+    "filepath": "LeetCode Daily/02053. Kth Distinct String in an Array.php",
+    "commit_hash": "487332b"
   }
 ]

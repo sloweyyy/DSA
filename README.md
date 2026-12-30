@@ -12,36 +12,36 @@ Here are my most recent LeetCode solutions:
 
 | Problem | Solution | Language | Commit |
 |---------|----------|----------|--------|
-| [Total Appeal of A String](https://leetcode.com/problems/total-appeal-of-a-string) | [View Solution](https://github.com/sloweyyy/DSA/blob/main/LeetCode%20Daily/02262.%20Total%20Appeal%20of%20A%20String.erl) | Erlang | [aadecf3](https://github.com/sloweyyy/DSA/commit/aadecf32fbabd31ca7ba6dff0ec3a80d9c81d534) |
-| [Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters) | [View Solution](https://github.com/sloweyyy/DSA/blob/main/LeetCode%20Daily/03545.%20Minimum%20Deletions%20for%20At%20Most%20K%20Distinct%20Characters.scala) | Scala | [814fb04](https://github.com/sloweyyy/DSA/commit/aadecf32fbabd31ca7ba6dff0ec3a80d9c81d534) |
-| [Check if an Original String Exists Given Two Encoded Strings](https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings) | [View Solution](https://github.com/sloweyyy/DSA/blob/main/LeetCode%20Daily/02060.%20Check%20if%20an%20Original%20String%20Exists%20Given%20Two%20Encoded%20Strings.ex) | Elixir | [baf84bb](https://github.com/sloweyyy/DSA/commit/aadecf32fbabd31ca7ba6dff0ec3a80d9c81d534) |
-| [Sum of Subarray Ranges](https://leetcode.com/problems/sum-of-subarray-ranges) | [View Solution](https://github.com/sloweyyy/DSA/blob/main/LeetCode%20Daily/02104.%20Sum%20of%20Subarray%20Ranges.rs) | Rust | [f31627b](https://github.com/sloweyyy/DSA/commit/aadecf32fbabd31ca7ba6dff0ec3a80d9c81d534) |
-| [Check If String Is a Prefix of Array](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array) | [View Solution](https://github.com/sloweyyy/DSA/blob/main/LeetCode%20Daily/01961.%20Check%20If%20String%20Is%20a%20Prefix%20of%20Array.py) | Python | [4128e8c](https://github.com/sloweyyy/DSA/commit/aadecf32fbabd31ca7ba6dff0ec3a80d9c81d534) |
-| [Minimum Cost to Divide Array Into Subarrays](https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays) | [View Solution](https://github.com/sloweyyy/DSA/blob/main/LeetCode%20Daily/03500.%20Minimum%20Cost%20to%20Divide%20Array%20Into%20Subarrays.cs) | C# | [1d72f39](https://github.com/sloweyyy/DSA/commit/aadecf32fbabd31ca7ba6dff0ec3a80d9c81d534) |
-| [Longest Arithmetic Sequence After Changing At Most One Element](https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element) | [View Solution](https://github.com/sloweyyy/DSA/blob/main/LeetCode%20Daily/03872.%20Longest%20Arithmetic%20Sequence%20After%20Changing%20At%20Most%20One%20Element.php) | PHP | [137b8f9](https://github.com/sloweyyy/DSA/commit/aadecf32fbabd31ca7ba6dff0ec3a80d9c81d534) |
-| [Longest Non-Decreasing Subarray After Replacing at Most One Element](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element) | [View Solution](https://github.com/sloweyyy/DSA/blob/main/LeetCode%20Daily/03738.%20Longest%20Non-Decreasing%20Subarray%20After%20Replacing%20at%20Most%20One%20Element.c) | C | [885a5bb](https://github.com/sloweyyy/DSA/commit/aadecf32fbabd31ca7ba6dff0ec3a80d9c81d534) |
-| [Find All Groups of Farmland](https://leetcode.com/problems/find-all-groups-of-farmland) | [View Solution](https://github.com/sloweyyy/DSA/blob/main/LeetCode%20Daily/01992.%20Find%20All%20Groups%20of%20Farmland.php) | PHP | [34dffda](https://github.com/sloweyyy/DSA/commit/aadecf32fbabd31ca7ba6dff0ec3a80d9c81d534) |
-| [Count Fertile Pyramids in a Land](https://leetcode.com/problems/count-fertile-pyramids-in-a-land) | [View Solution](https://github.com/sloweyyy/DSA/blob/main/LeetCode%20Daily/02088.%20Count%20Fertile%20Pyramids%20in%20a%20Land.go) | Go | [1b67488](https://github.com/sloweyyy/DSA/commit/aadecf32fbabd31ca7ba6dff0ec3a80d9c81d534) |
+| [Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array) | [View Solution](https://github.com/sloweyyy/DSA/blob/main/LeetCode%20Daily/02053.%20Kth%20Distinct%20String%20in%20an%20Array.php) | PHP | [487332b](https://github.com/sloweyyy/DSA/commit/487332b47a181bebbd055c41268d5b5808e2aa2f) |
+| [Total Appeal of A String](https://leetcode.com/problems/total-appeal-of-a-string) | [View Solution](https://github.com/sloweyyy/DSA/blob/main/LeetCode%20Daily/02262.%20Total%20Appeal%20of%20A%20String.erl) | Erlang | [aadecf3](https://github.com/sloweyyy/DSA/commit/487332b47a181bebbd055c41268d5b5808e2aa2f) |
+| [Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters) | [View Solution](https://github.com/sloweyyy/DSA/blob/main/LeetCode%20Daily/03545.%20Minimum%20Deletions%20for%20At%20Most%20K%20Distinct%20Characters.scala) | Scala | [814fb04](https://github.com/sloweyyy/DSA/commit/487332b47a181bebbd055c41268d5b5808e2aa2f) |
+| [Check if an Original String Exists Given Two Encoded Strings](https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings) | [View Solution](https://github.com/sloweyyy/DSA/blob/main/LeetCode%20Daily/02060.%20Check%20if%20an%20Original%20String%20Exists%20Given%20Two%20Encoded%20Strings.ex) | Elixir | [baf84bb](https://github.com/sloweyyy/DSA/commit/487332b47a181bebbd055c41268d5b5808e2aa2f) |
+| [Sum of Subarray Ranges](https://leetcode.com/problems/sum-of-subarray-ranges) | [View Solution](https://github.com/sloweyyy/DSA/blob/main/LeetCode%20Daily/02104.%20Sum%20of%20Subarray%20Ranges.rs) | Rust | [f31627b](https://github.com/sloweyyy/DSA/commit/487332b47a181bebbd055c41268d5b5808e2aa2f) |
+| [Check If String Is a Prefix of Array](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array) | [View Solution](https://github.com/sloweyyy/DSA/blob/main/LeetCode%20Daily/01961.%20Check%20If%20String%20Is%20a%20Prefix%20of%20Array.py) | Python | [4128e8c](https://github.com/sloweyyy/DSA/commit/487332b47a181bebbd055c41268d5b5808e2aa2f) |
+| [Minimum Cost to Divide Array Into Subarrays](https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays) | [View Solution](https://github.com/sloweyyy/DSA/blob/main/LeetCode%20Daily/03500.%20Minimum%20Cost%20to%20Divide%20Array%20Into%20Subarrays.cs) | C# | [1d72f39](https://github.com/sloweyyy/DSA/commit/487332b47a181bebbd055c41268d5b5808e2aa2f) |
+| [Longest Arithmetic Sequence After Changing At Most One Element](https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element) | [View Solution](https://github.com/sloweyyy/DSA/blob/main/LeetCode%20Daily/03872.%20Longest%20Arithmetic%20Sequence%20After%20Changing%20At%20Most%20One%20Element.php) | PHP | [137b8f9](https://github.com/sloweyyy/DSA/commit/487332b47a181bebbd055c41268d5b5808e2aa2f) |
+| [Longest Non-Decreasing Subarray After Replacing at Most One Element](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element) | [View Solution](https://github.com/sloweyyy/DSA/blob/main/LeetCode%20Daily/03738.%20Longest%20Non-Decreasing%20Subarray%20After%20Replacing%20at%20Most%20One%20Element.c) | C | [885a5bb](https://github.com/sloweyyy/DSA/commit/487332b47a181bebbd055c41268d5b5808e2aa2f) |
+| [Find All Groups of Farmland](https://leetcode.com/problems/find-all-groups-of-farmland) | [View Solution](https://github.com/sloweyyy/DSA/blob/main/LeetCode%20Daily/01992.%20Find%20All%20Groups%20of%20Farmland.php) | PHP | [34dffda](https://github.com/sloweyyy/DSA/commit/487332b47a181bebbd055c41268d5b5808e2aa2f) |
 
 
 ## 📊 Languages Used
 
 Here's a breakdown of the languages I've been using, along with their contribution percentage:
 
-- Java: 17.96%
-- JavaScript: 16.69%
-- TypeScript: 14.02%
-- C++: 11.12%
-- C#: 10.78%
-- Python: 6.26%
-- Go: 5.91%
-- PHP: 2.55%
+- Java: 17.94%
+- JavaScript: 16.67%
+- TypeScript: 14.00%
+- C++: 11.11%
+- C#: 10.76%
+- Python: 6.25%
+- Go: 5.90%
+- PHP: 2.66%
 - Scala: 1.85%
 - Erlang: 1.74%
 - Kotlin: 1.74%
-- C: 1.62%
 - Dart: 1.62%
-- Elixir: 1.51%
+- C: 1.62%
+- Elixir: 1.50%
 - Rust: 1.39%
 - Swift: 1.16%
 - Ruby: 1.04%
@@ -87,4 +87,4 @@ Feel free to reach out via email at truonglevinhphuc2006@gmail.com for any quest
 
 ---
 
-*Last updated: 2026-12-24 06:55:36 UTC*
+*Last updated: 2026-12-30 16:47:19 UTC*
