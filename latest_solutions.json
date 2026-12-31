@@ -1,13 +1,5 @@
 [
   {
-    "problem_number": "01992",
-    "title": "Find All Groups of Farmland",
-    "language": "PHP",
-    "leetcode_url": "https://leetcode.com/problems/find-all-groups-of-farmland",
-    "filepath": "LeetCode Daily/01992. Find All Groups of Farmland.php",
-    "commit_hash": "34dffda"
-  },
-  {
     "problem_number": "03738",
     "title": "Longest Non-Decreasing Subarray After Replacing at Most One Element",
     "language": "C",
@@ -78,5 +70,13 @@
     "leetcode_url": "https://leetcode.com/problems/kth-distinct-string-in-an-array",
     "filepath": "LeetCode Daily/02053. Kth Distinct String in an Array.php",
     "commit_hash": "487332b"
+  },
+  {
+    "problem_number": "01791",
+    "title": "Find Center of Star Graph",
+    "language": "Swift",
+    "leetcode_url": "https://leetcode.com/problems/find-center-of-star-graph",
+    "filepath": "LeetCode Daily/01791. Find Center of Star Graph.swift",
+    "commit_hash": "2b7a3b6"
   }
 ]
