@@ -1,13 +1,5 @@
 [
   {
-    "problem_number": "03872",
-    "title": "Longest Arithmetic Sequence After Changing At Most One Element",
-    "language": "PHP",
-    "leetcode_url": "https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element",
-    "filepath": "LeetCode Daily/03872. Longest Arithmetic Sequence After Changing At Most One Element.php",
-    "commit_hash": "137b8f9"
-  },
-  {
     "problem_number": "03500",
     "title": "Minimum Cost to Divide Array Into Subarrays",
     "language": "C#",
@@ -78,5 +70,13 @@
     "leetcode_url": "https://leetcode.com/problems/first-bad-version",
     "filepath": "LeetCode Daily/00278. First Bad Version.c",
     "commit_hash": "3bcc5cb"
+  },
+  {
+    "problem_number": "01796",
+    "title": "Second Largest Digit in a String",
+    "language": "Java",
+    "leetcode_url": "https://leetcode.com/problems/second-largest-digit-in-a-string",
+    "filepath": "LeetCode Daily/01796. Second Largest Digit in a String.java",
+    "commit_hash": "9a62c2f"
   }
 ]
